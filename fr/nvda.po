@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 00:09+0000\n"
-"PO-Revision-Date: 2026-12-03 15:25\n"
+"PO-Revision-Date: 2026-12-04 08:47\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -9935,7 +9935,7 @@ msgstr "Khmer intégral"
 #. braille settings dialog.
 #: brailleTables\__tables.py:399
 msgid "Northern Kurdish grade 0"
-msgstr "Kurde du Nord grade 0"
+msgstr "Kurde du Nord Braille informatique"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -9971,7 +9971,7 @@ msgstr "Kashmiri intégral"
 #. braille settings dialog.
 #: brailleTables\__tables.py:423
 msgid "Kyrgyz braille"
-msgstr ""
+msgstr "Kirghize"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -10319,13 +10319,13 @@ msgstr "Suédois Braille intégral"
 #. braille settings dialog.
 #: brailleTables\__tables.py:649
 msgid "Swedish uncontracted braille (detailed)"
-msgstr "suédois braille intégral (détaillé)"
+msgstr "Suédois braille intégral (détaillé)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:655
 msgid "Swedish uncontracted braille (phonetics)"
-msgstr "suédois braille intégral (phonétique)"
+msgstr "Suédois braille intégral (phonétique)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -10337,7 +10337,7 @@ msgstr "Suédois Braille partiellement abrégé"
 #. braille settings dialog.
 #: brailleTables\__tables.py:664
 msgid "Swedish partially contracted braille (detailed)"
-msgstr "suédois braille partiellement abrégé (detailed)"
+msgstr "Suédois braille partiellement abrégé (detailed)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -10349,43 +10349,43 @@ msgstr "Suédois Braille abrégé"
 #. braille settings dialog.
 #: brailleTables\__tables.py:674
 msgid "Swedish contracted braille (detailed)"
-msgstr "suédois braille abrégé (detailed)"
+msgstr "Suédois braille abrégé (detaillé)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:679
 msgid "Swedish 8 dot uncontracted braille"
-msgstr "suédois braille intégral 8 points"
+msgstr "Suédois braille intégral 8 points"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:684
 msgid "Swedish 8 dot uncontracted braille (detailed)"
-msgstr "suédois braille intégral 8 points (détaillé)"
+msgstr "Suédois braille intégral 8 points (détaillé)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:690
 msgid "Swedish 8 dot partially contracted braille"
-msgstr "suédois braille partiellement abrégé 8 points"
+msgstr "Suédois braille partiellement abrégé 8 points"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:697
 msgid "Swedish 8 dot partially contracted braille (detailed)"
-msgstr "suédois braille partiellement abrégé 8 points (détaillé)"
+msgstr "Suédois braille partiellement abrégé 8 points (détaillé)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:704
 msgid "Swedish 8 dot contracted braille"
-msgstr "suédois braille abrégé 8 points"
+msgstr "Suédois braille abrégé 8 points"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:711
 msgid "Swedish 8 dot contracted braille (detailed)"
-msgstr "suédois braille abrégé 8 points (détaillé)"
+msgstr "Suédois braille abrégé 8 points (détaillé)"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -10523,7 +10523,7 @@ msgstr "Ukrainien Braille littéraire (détaillé)"
 #. braille settings dialog.
 #: brailleTables\__tables.py:790
 msgid "Ukrainian braille with European letters"
-msgstr ""
+msgstr "Braille ukrainien avec lettres européennes"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -14443,7 +14443,7 @@ msgstr "Les options suivantes contrôlent la présentation du contenu mathémati
 #: gui\settingsDialogs.py:2863 mathPres\MathCAT\preferences.py:139
 msgctxt "math"
 msgid "Speech"
-msgstr "Parole"
+msgstr "Lecture"
 
 #. Translators: Select an impairment for MathCAT
 #: gui\settingsDialogs.py:2870
@@ -14467,13 +14467,13 @@ msgstr "Séparateur décimal pour les nombres :"
 #: gui\settingsDialogs.py:2921
 msgctxt "math"
 msgid "Speech style:"
-msgstr "Style de parole :"
+msgstr "Style de lecture :"
 
 #. Translators: MathCAT's verbosity setting
 #: gui\settingsDialogs.py:2935
 msgctxt "math"
 msgid "Speech verbosity:"
-msgstr "Verbosité de la parole :"
+msgstr "Niveau de détail :"
 
 #. Translators: MathCAT's relative speed setting
 #: gui\settingsDialogs.py:2947
@@ -17289,7 +17289,7 @@ msgstr "Personnalisé"
 #: mathPres\MathCAT\preferences.py:67 mathPres\MathCAT\preferences.py:115
 msgctxt "math"
 msgid "Terse"
-msgstr "Concis"
+msgstr "Succint"
 
 #. Translators: options for speech verbosity -- "medium" = try to be neither too terse nor too verbose
 #. Translators: options for navigation verbosity -- "medium" = try to be nether too terse nor too verbose words

@@ -6836,9 +6836,9 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
         <note appliesTo="source">line: 32</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Translated into 61 languages</source>
-        <target>Translated into 61 languages</target>
+        <target>Une traduction dans 61 langues</target>
       </segment>
     </unit>
     <unit id="137a5d15-17a5-49db-b795-9a88989dad16">
@@ -7077,9 +7077,9 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       <notes>
         <note appliesTo="source">line: 63</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Besides English, NVDA has been translated into 61 languages including: Afrikaans, Albanian, Amharic, Arabic, Aragonese, Azerbaijani, Bosnian, Bulgarian, Burmese, Cambodian, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Farsi, Finnish, French, Galician, Georgian, German (Germany and Switzerland), Greek, Hebrew, Hindi, Hungarian, Icelandic, Irish, Italian, Japanese, Kannada, Korean, Kurdish (Central and Northern), Kyrgyz, Lithuanian, Macedonian, Mongolian, Nepali, Norwegian (Bokmål and Nynorsk), Polish, Portuguese (Brazil and Portugal), Punjabi, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish (Colombia and Spain), Swedish, Tamil, Thai, Turkish, Turkmen, Ukrainian and Vietnamese.</source>
-        <target>Besides English, NVDA has been translated into 61 languages including: Afrikaans, Albanian, Amharic, Arabic, Aragonese, Azerbaijani, Bosnian, Bulgarian, Burmese, Cambodian, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, Farsi, Finnish, French, Galician, Georgian, German (Germany and Switzerland), Greek, Hebrew, Hindi, Hungarian, Icelandic, Irish, Italian, Japanese, Kannada, Korean, Kurdish (Central and Northern), Kyrgyz, Lithuanian, Macedonian, Mongolian, Nepali, Norwegian (Bokmål and Nynorsk), Polish, Portuguese (Brazil and Portugal), Punjabi, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish (Colombia and Spain), Swedish, Tamil, Thai, Turkish, Turkmen, Ukrainian and Vietnamese.</target>
+        <target>En plus de l'anglais, NVDA a été traduit en 61 langues, y compris : afrikaans, albanais, amharique, arabe, aragonais, azerbaïdjanais, bosniaque, bulgare, birman, catalan, cambodgien, chinois (simplifié et traditionnel), croate, tchèque, danois, néerlandais, farsi, finnois, français, galicien, géorgien, allemand (Allemagne et Suisse), grec, hébreu, hindi, hongrois, islandais, irlandais, italien, japonais, kannada, coréen, kurde (central et du Nord), kirghiz, lituanien, macédonien, mongol, népalais, norvégien (bokmål et nynorsk), polonais, portugais (Brésil et Portugal), pendjabi, roumain, russe, serbe, slovaque, slovène, espagnol (Colombie et Espagne), suédois, tamoul, thaï, turc, turkmène, ukrainien et vietnamien.</target>
       </segment>
     </unit>
     <unit id="6dbfeab6-d167-4f5e-9706-f501d729511e">
@@ -30381,7 +30381,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>Speech Options</source>
-        <target>Options de la parole</target>
+        <target>Options de lecture</target>
       </segment>
     </unit>
     <unit id="9907cc97-b1ab-4892-89da-3819168e90ee">
@@ -30401,7 +30401,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>This controls whether certain notations are disambiguated or not in speech.</source>
-        <target>Cela contrôle si certaines notations sont désambiguïsées ou non dans la lecture vocale.</target>
+        <target>Cela contrôle si certaines notations sont désambiguïsées ou non lors de la lecture vocale.</target>
       </segment>
     </unit>
     <unit id="95018172-aa7a-48fb-bc65-e2bc1395d794">
@@ -30545,7 +30545,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>Speech Style</source>
-        <target>Style de parole</target>
+        <target>Style de lecture</target>
       </segment>
     </unit>
     <unit id="8ae345f5-2710-4c4d-9203-e3796b6e6f9c">
@@ -30704,7 +30704,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>Speech verbosity</source>
-        <target>Verbosité de la parole</target>
+        <target>Niveau de détail</target>
       </segment>
     </unit>
     <unit id="24151c2e-dd3a-42f2-a213-daf633d810b8">
@@ -30733,7 +30733,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source> Options | Terse, Medium, Verbose </source>
-        <target> Options | Concis, Moyen, Détaillé </target>
+        <target> Options | Succint, Moyen, Détaillé </target>
       </segment>
     </unit>
     <unit id="c8827e40-90a5-4dc7-aebe-11b31c27d34a">
