@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="fr">
-  <file id="changes.md" original="https://raw.githubusercontent.com/nvaccess/nvda/f705f24128a035d3cca9d5389a0540e6f7f6f57f/user_docs/en/changes.md">
+  <file id="changes.md" original="https://raw.githubusercontent.com/nvaccess/nvda/f7ff5ccbc48003417d9963fb9eacd414c3789c2f/user_docs/en/changes.md">
     <skeleton>
 # $(ID:4bf3ec03-2d43-474a-aef0-92b334e594ed)
 
@@ -110,7 +110,7 @@ $(ID:d1be069a-0fb0-4589-9836-3e19af897e07)
 $(ID:b6f0cdb2-be7f-4227-b71e-77d0aec9871c)
 $(ID:1efd867c-df35-4a5a-8714-a224aac82b7b)
 
-* $(ID:acea7195-49f8-43bd-a322-f018deaabb00)
+* $(ID:f4c315b6-b969-42a9-9680-720c319ba27d)
   * $(ID:950c31ef-1052-45f1-986c-151d951b3a7d)
 * $(ID:41623bb5-5a86-4a92-9a8f-6cd5ac50104c)
 $(ID:f61b1a58-490c-43e2-ad93-89bb36c58acd)
@@ -7492,14 +7492,14 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <target>Veuillez ouvrir un ticket (issue) sur GitHub si votre extension rencontre des problèmes lors de la mise à jour vers la nouvelle API.</target>
       </segment>
     </unit>
-    <unit id="acea7195-49f8-43bd-a322-f018deaabb00">
+    <unit id="f4c315b6-b969-42a9-9680-720c319ba27d">
       <notes>
         <note appliesTo="source">line: 110</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="initial">
-        <source>Python has been updated to 3.15.2. (#21239)</source>
-        <target>Python has been updated to 3.15.2. (#21239)</target>
+        <source>Python has been updated to 3.15.3. (#21239, #21291)</source>
+        <target>Python has been updated to 3.15.3. (#21239, #21291)</target>
       </segment>
     </unit>
     <unit id="950c31ef-1052-45f1-986c-151d951b3a7d">
@@ -7798,7 +7798,7 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <note appliesTo="source">line: 147</note>
         <note appliesTo="source">prefix: ## </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>2026.3.3</source>
         <target>2026.3.3</target>
       </segment>
@@ -7807,9 +7807,9 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
       <notes>
         <note appliesTo="source">line: 149</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>This is a patch release to fix some bugs.</source>
-        <target>This is a patch release to fix some bugs.</target>
+        <target>Il s'agit d'une mise à jour corrective visant à résoudre certains bugs.</target>
       </segment>
     </unit>
     <unit id="11e4ea93-08d1-4361-a48f-e313cf9d13b8">
@@ -7817,9 +7817,9 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <note appliesTo="source">line: 151</note>
         <note appliesTo="source">prefix: ### </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Bug Fixes</source>
-        <target>Bug Fixes</target>
+        <target>Corrections de bogues</target>
       </segment>
     </unit>
     <unit id="ddd2efa4-99e9-4d4b-9d92-0f1d0afb3295">
@@ -7827,9 +7827,9 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <note appliesTo="source">line: 153</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Fixed NVDA failing to start on systems without AVX support, which prevented installation and updates. (#21255, @cary-rowen)</source>
-        <target>Fixed NVDA failing to start on systems without AVX support, which prevented installation and updates. (#21255, @cary-rowen)</target>
+        <target>Correction d'un problème empêchant le démarrage de NVDA sur les systèmes ne prenant pas en charge AVX, ce qui empêchait l'installation et les mises à jour. (#21255, @cary-rowen)</target>
       </segment>
     </unit>
     <unit id="3b281c6f-a1bc-4197-b3fb-67a2ad016ff5">
@@ -7837,9 +7837,9 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <note appliesTo="source">line: 154</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Fixed bugs related to invalid custom settings provided by add-ons. (#21231, @nvdaes)</source>
-        <target>Fixed bugs related to invalid custom settings provided by add-ons. (#21231, @nvdaes)</target>
+        <target>Correction de bogues liés à des paramètres personnalisés invalides fournis par les extensions. (#21231, @nvdaes)</target>
       </segment>
     </unit>
     <unit id="fc52154d-f8cc-4874-8c1d-316ed5e321f0">
@@ -7847,9 +7847,9 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <note appliesTo="source">line: 155</note>
         <note appliesTo="source">prefix:   * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>If an add-on has registered a custom section with an invalid spec, NVDA won't be restarted indefinitely.</source>
-        <target>If an add-on has registered a custom section with an invalid spec, NVDA won't be restarted indefinitely.</target>
+        <target>Si une extension a enregistré une section personnalisée avec une spécification invalide, NVDA ne sera pas redémarré indéfiniment.</target>
       </segment>
     </unit>
     <unit id="9b6830fa-cc5f-410e-ac19-e785662669f1">
@@ -7857,9 +7857,9 @@ $(ID:efa13148-65e5-4484-85b1-9e57c61df3e3)
         <note appliesTo="source">line: 156</note>
         <note appliesTo="source">prefix:   * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Registered custom sections won't be loaded in configuration when add-ons are disabled.</source>
-        <target>Registered custom sections won't be loaded in configuration when add-ons are disabled.</target>
+        <target>Les sections personnalisées enregistrées ne seront pas chargées dans la configuration lorsque les extensions sont désactivés.</target>
       </segment>
     </unit>
     <unit id="a9c4a7e6-f2ca-4134-85f1-5f18c7fa850c">
